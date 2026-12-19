@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
-    <img src="logo.svg" alt="Ankur Labs" height="56">
+    <source media="(prefers-color-scheme: dark)" srcset="ankur-labs-logo-dark.svg">
+    <img src="ankur-labs-logo.svg" alt="Ankur Labs" height="56">
   </picture>
 </p>
 
